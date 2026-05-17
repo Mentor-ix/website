@@ -1,0 +1,535 @@
+/* =========================
+ESTILOS GENERALES
+========================= */
+
+*{
+box-sizing:border-box;
+}
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+main{
+max-width:1200px;
+margin:auto;
+padding:30px;
+}
+
+main{
+
+margin-top:100px;
+
+}
+
+/* =========================
+HEADER BARRA FIJA
+========================= */
+
+.header-barra{
+
+background:#1d72b8;
+color:white;
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+
+z-index:1000;
+
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+
+}
+
+/* contenedor interno */
+
+.header-contenido{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:10px 30px;
+
+}
+
+/* logo */
+
+.logo img{
+
+height:100px;
+
+}
+
+/* titulo */
+
+.titulo{
+
+margin-left:50px;
+
+}
+
+.titulo h1{
+
+margin:0;
+font-size:26px;
+
+}
+
+.titulo p{
+
+margin:0;
+font-size:13px;
+
+}
+
+.titulo{
+display:flex;
+flex-direction:column;
+}
+
+/* menu */
+
+.menu{
+
+margin-left:auto;
+
+}
+
+.menu a{
+
+color:white;
+text-decoration:none;
+font-weight:bold;
+margin-left:20px;
+
+}
+
+.menu a:hover{
+
+text-decoration:underline;
+
+}
+
+/* =========================
+FOOTER COLUMNAS
+========================= */
+
+.footer-contenedor{
+
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+gap:40px;
+flex-wrap:wrap;
+
+}
+
+.footer-columna{
+text-align:center;
+}
+
+.footer-columna{
+
+flex:1;
+min-width:200px;
+
+}
+
+.footer-columna h4{
+
+margin-bottom:10px;
+
+}
+
+.footer-columna p{
+
+margin:5px 0;
+
+}
+
+.copyright{
+
+margin-top:15px;
+font-size:14px;
+
+}
+
+/* =========================
+INDEX.HTML
+========================= */
+
+.index-intro{
+
+text-align:center;
+margin-bottom:40px;
+
+}
+
+.index-servicios{
+
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+
+}
+
+.servicio-card{
+
+background:white;
+padding:25px;
+width:260px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+transition:0.25s;
+
+}
+
+.servicio-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* =========================
+NOSOTROS.HTML
+========================= */
+
+.nosotros-info{
+
+line-height:1.7;
+max-width:800px;
+margin:auto;
+font-size:17px;
+
+}
+
+.contenedor-mentores {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.mentor-destacado {
+  flex: 1;
+}
+
+.nosotros-mentores h2 {
+  justify-items: center;
+}
+
+/* =========================
+SERVICIOS.HTML
+========================= */
+
+.servicios-grid{
+
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+
+}
+
+.servicio-box{
+
+background:white;
+padding:25px;
+width:260px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.25s;
+
+}
+
+.servicio-box:hover{
+
+transform:translateY(-6px);
+
+}
+
+/* =========================
+MENTORES.HTML
+========================= */
+
+.mentores-grid{
+
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+
+}
+
+.mentor-card{
+
+background:white;
+width:250px;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+
+}
+
+.mentor-card img{
+
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+
+}
+
+.mentor-card:hover{
+
+transform:scale(1.05);
+
+}
+
+/* =========================
+BOTONES GENERALES
+========================= */
+
+button{
+
+background:#0077cc;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+
+}
+
+button:hover{
+
+background:#005fa3;
+
+}
+
+/* =========================
+BOTON VOLVER
+========================= */
+
+.boton-volver{
+
+background-color:#1d72b8;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+font-size:14px;
+cursor:pointer;
+margin-bottom:10px;
+
+}
+
+.boton-volver:hover{
+
+background-color:#155a91;
+
+}
+
+/* =========================
+CONTACTO.HTML
+========================= */
+
+.contacto-form{
+
+max-width:500px;
+margin:auto;
+
+}
+
+.contacto-form input,
+.contacto-form textarea{
+
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:20px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:15px;
+
+}
+
+.contacto-form textarea{
+
+resize:vertical;
+
+}
+
+.contacto-form button{
+
+background:#0077cc;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer;
+
+}
+
+.contacto-form button:hover{
+
+background:#005fa3;
+
+}
+
+.T1 {
+
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.d1 {
+
+  display:flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.d1 p {
+
+  white-space: nowrap;
+}
+
+.contenedor-mapa {
+
+display: flex;
+justify-content: center;
+margin-top: 50px;
+margin-left: 20px;
+}
+
+.mi-mapa {
+
+  width: 100%;
+  height: 400px;
+
+}
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+.index-servicios{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.servicios-grid{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.mentores-grid{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+main{
+
+padding:20px;
+
+}
+
+}
+
+
+.centrada {
+  display: block;
+  margin: 0 auto;
+}
+
+.slider {
+position:relative;
+width:100%;
+height:160px;
+overflow:hidden;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.slider img{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transition:opacity 1s ease-in-out;
+
+  transform: scale(1.2) translateX(-35%);
+}
+
+.slider img.active{
+opacity:1;
+
+}
+
+
+.slider-valores{
+  position:relative;
+  width:100%;
+  height:300px;
+  overflow:hidden;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+
+.slider-valores img{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transition:opacity 1s ease-in-out;
+}
+
+.slider-valores img.active{
+  opacity:1;
+}
+
+/* flechas */
+.slider-valores button{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(0,0,0,0.5);
+  color:white;
+  border:none;
+  font-size:25px;
+  padding:10px;
+  cursor:pointer;
+  border-radius:50%;
+}
+
+.prev-valores{
+  left:10px;
+}
+
+.next-valores{
+  right:10px;
+}

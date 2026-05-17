@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Materias académicas disponibles en Mentorix.">
+<meta name="keywords" content="matemáticas, programación, física, mentorías">
+<meta name="author" content="Mentorix">
+<meta name="robots" content="index, follow">
+
+<link rel="stylesheet" href="../css/estilos.css">
+
+<title>Mentorix | Mentorías Académicas</title>
+
+<link rel="icon" type="image/png" href="../multimedia/logo.png">
+
+</head>
+
+<body class="pagina-academico">
+
+<header class="header-barra">
+
+<div class="header-contenido">
+
+<div class="logo">
+<img src="../multimedia/logo.png" alt="Logo Mentorix">
+</div>
+
+<div class="titulo">
+<h1>Mentorix</h1>
+<p>Conectando conocimiento con aprendizaje</p>
+</div>
+
+<nav class="menu">
+
+<a href="../index.html">Inicio</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="servicios.html">Servicios</a>
+<a href="contacto.html">Contacto</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<main>
+
+<button onclick="history.back()" class="boton-volver">← Volver</button>
+
+<section>
+
+<h2>Mentorías Académicas</h2>
+
+<p>
+En esta área encontrarás mentorías enfocadas en materias académicas
+para estudiantes de diferentes niveles educativos.
+</p>
+
+</section>
+
+
+<section class="servicios-grid">
+
+<div class="servicio-box">
+
+    <div class="slider">
+        <img src="../multimedia/academico1-1.jpg" class="active">
+        <img src="../multimedia/academico1-2.jpg">
+        <img src="../multimedia/academico1-3.jpg">
+    </div>
+
+<h3>Matemáticas</h3>
+
+<p>Aprende álgebra, cálculo y resolución de problemas matemáticos.</p>
+
+<a href="matematicas.html">Ver mentores</a>
+
+</div>
+
+<div class="servicio-box">
+
+  <div class="slider">
+    <img src="../multimedia/academico2-1.jpg" class="active">
+    <img src="../multimedia/academico2-2.jpg">
+    <img src="../multimedia/academico2-3.jpg">
+</div>
+
+<h3>Programación</h3>
+
+<p>Aprende lógica de programación y desarrollo web desde cero.</p>
+
+<a href="programacion.html">Ver mentores</a>
+
+</div>
+
+<div class="servicio-box">
+
+  <div class="slider">
+    <img src="../multimedia/academico3-1.jpg" class="active">
+    <img src="../multimedia/academico3-2.jpg">
+    <img src="../multimedia/academico3-3.jpg">
+</div>
+
+<h3>Física</h3>
+
+<p>Comprende conceptos de física aplicada y mecánica.</p>
+
+<a href="fisica.html">Ver mentores</a>
+
+</div>
+
+</section>
+
+</main>
+
+<script>
+    const sliders = document.querySelectorAll(".slider");
+    
+    sliders.forEach(slider => {
+      const images = slider.querySelectorAll("img");
+      let index = 0;
+    
+      setInterval(() => {
+        images[index].classList.remove("active");
+        index = (index + 1) % images.length;
+        images[index].classList.add("active");
+      }, 3000); // cambia cada 3 segundos
+    });
+    </script>
+
+
+<footer>
+
+<hr>
+
+<div class="footer-contenedor">
+
+<div class="footer-columna">
+<h4>Mentorix</h4>
+<p>Conectando conocimiento con aprendizaje.</p>
+<p class="copyright">© 2026 Mentorix</p>
+</div>
+
+<div class="footer-columna">
+<h4>Contacto</h4>
+<p>Email: contacto@mentorix.com</p>
+<p>Tel: +52 33 3656 5753</p>
+</div>
+
+<div class="footer-columna">
+<h4>Ubicación</h4>
+<p>Zapopan</p>
+<p>Jalisco, México</p>
+</div>
+
+</div>
+
+</footer>

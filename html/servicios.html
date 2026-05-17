@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explora los servicios educativos que ofrece Mentorix.">
+<meta name="keywords" content="mentorías, servicios educativos">
+<meta name="author" content="Alan Andrade">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../css/estilos.css">
+
+<title>Mentorix | Servicios</title>
+<link rel="icon" type="image/png" href="../multimedia/logo.png">
+
+</head>
+
+<body>
+
+<header class="header-barra">
+
+<div class="header-contenido">
+
+<div class="logo">
+<img src="../multimedia/logo.png" alt="Logo Mentorix">
+</div>
+
+<div class="titulo">
+<h1>Mentorix</h1>
+<p>Conectando conocimiento con aprendizaje</p>
+</div>
+
+<nav class="menu">
+
+<a href="../index.html">Inicio</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="servicios.html">Servicios</a>
+<a href="contacto.html">Contacto</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<main>
+
+<section>
+
+<h2>Nuestros Servicios</h2>
+
+<p>
+Mentorix ofrece diferentes áreas de aprendizaje donde puedes encontrar
+mentores especializados que te ayudarán a mejorar tus habilidades.
+</p>
+
+</section>
+
+
+<section class="servicios-grid">
+
+  <div class="servicio-box">
+
+<div class="slider">
+    <img src="../multimedia/academico1.jpg" class="active">
+    <img src="../multimedia/academico2.jpg">
+    <img src="../multimedia/academico3.jpg">
+</div>
+
+    <h3>Mentorías Académicas</h3>
+    <p>Aprende materias escolares y universitarias.</p>
+    <a href="academico.html">Explorar materias</a>
+  </div>
+
+  <div class="servicio-box">
+
+<div class="slider">
+    <img src="../multimedia/deportivo1.jpg" class="active">
+    <img src="../multimedia/deportivo2.jpg">
+    <img src="../multimedia/deportivo3.jpg">
+</div>
+
+    <h3>Mentorías Deportivas</h3>
+    <p>Entrenamiento y asesoría en diferentes deportes.</p>
+    <a href="deportivo.html">Explorar materias</a>
+  </div>
+
+  <div class="servicio-box">
+
+<div class="slider">
+    <img src="../multimedia/artistico1.jpg" class="active">
+    <img src="../multimedia/artistico2.jpg">
+    <img src="../multimedia/artistico3.jpg">
+</div>
+
+    <h3>Mentorías Artísticas</h3>
+    <p>Desarrolla tu creatividad con mentores expertos.</p>
+    <a href="artistico.html">Explorar materias</a>
+  </div>
+
+</section>
+
+</main>
+
+<script>
+const sliders = document.querySelectorAll(".slider");
+
+sliders.forEach(slider => {
+  const images = slider.querySelectorAll("img");
+  let index = 0;
+
+  setInterval(() => {
+    images[index].classList.remove("active");
+    index = (index + 1) % images.length;
+    images[index].classList.add("active");
+  }, 3000); // cambia cada 3 segundos
+});
+</script>
+
+<footer>
+
+<hr>
+
+<div class="footer-contenedor">
+
+<div class="footer-columna">
+<h4>Mentorix</h4>
+<p>Conectando conocimiento con aprendizaje.</p>
+<p class="copyright">© 2026 Mentorix</p>
+</div>
+
+<div class="footer-columna">
+<h4>Contacto</h4>
+<p>Email: contacto@mentorix.com</p>
+<p>Tel: +52 33 3656 5753</p>
+</div>
+
+<div class="footer-columna">
+<h4>Ubicación</h4>
+<p>Zapopan</p>
+<p>Jalisco, México</p>
+</div>
+
+</div>
+
+</footer>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Conoce la historia y misión de Mentorix.">
+<meta name="keywords" content="mentorix, empresa educativa, mentorías">
+<meta name="author" content="Alexa López">
+<meta name="robots" content="index, follow">
+
+<link rel="stylesheet" href="../css/estilos.css">
+
+<title>Mentorix | Nosotros</title>
+<link rel="icon" type="image/png" href="../multimedia/logo.png">
+
+</head>
+
+<body class="pagina-nosotros">
+
+<header class="header-barra">
+
+<div class="header-contenido">
+
+<div class="logo">
+<img src="../multimedia/logo.png" alt="Logo Mentorix">
+</div>
+
+<div class="titulo">
+<h1>Mentorix</h1>
+<p>Conectando conocimiento con aprendizaje</p>
+</div>
+
+<nav class="menu">
+
+<a href="../index.html">Inicio</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="servicios.html">Servicios</a>
+<a href="contacto.html">Contacto</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<main>
+
+<section class="nosotros-historia">
+
+<h2>Sobre Mentorix</h2>
+
+<p>
+Mentorix es una plataforma creada con el objetivo de conectar a estudiantes
+con mentores especializados en diferentes áreas del conocimiento. La idea
+surge de la necesidad de contar con aprendizaje personalizado que ayude
+a las personas a desarrollar nuevas habilidades.
+</p>
+
+<img src="../multimedia/conectar.jpeg" alt="Conectar con los alumnos" width="500" class="centrada">
+
+</section>
+
+<section class="nosotros-mision">
+
+<h2>Misión</h2>
+
+<p>
+Brindar acceso a mentorías personalizadas que faciliten el aprendizaje y
+permitan a los estudiantes mejorar sus habilidades académicas, deportivas
+y artísticas.
+</p>
+
+</section>
+
+
+<section class="nosotros-vision">
+
+<h2>Visión</h2>
+
+<p>
+Convertirse en una plataforma líder en mentorías educativas que conecte
+a estudiantes y profesionales en todo el mundo.
+</p>
+
+</section>
+
+
+<section class="nosotros-valores">
+
+<h2>Valores</h2>
+
+<ul>
+
+<li>Educación accesible</li>
+<li>Aprendizaje continuo</li>
+<li>Colaboración</li>
+<li>Innovación educativa</li>
+
+</ul>
+
+<div class="slider-valores">
+
+    <button class="prev-valores">&#10094;</button>
+    
+    <img src="../multimedia/aprendizaje.jpg" class="active">
+    <img src="../multimedia/colaboracion.jpg">
+    <img src="../multimedia/educacion.jpg">
+    <img src="../multimedia/innovacion.jpg">
+    
+    <button class="next-valores">&#10095;</button>
+    
+    </div>
+
+</section>
+
+<section class="nosotros-mentores">
+
+<h2>Mentores destacados</h2>
+
+<div class="contenedor-mentores">
+
+
+<article class="mentor-destacado">
+
+<h3>Carlos Rivera</h3>
+
+<p>
+Especialista en matemáticas con más de 5 años de experiencia
+ayudando a estudiantes universitarios a mejorar su rendimiento.
+</p>
+
+</article>
+
+
+<article class="mentor-destacado">
+
+<h3>Fernanda León</h3>
+
+<p>
+Especialista en entrenamiento acuático para principiantes y
+perfeccionamiento de estilos enfocados en la resistencia.
+</p>
+
+</article>
+
+
+<article class="mentor-destacado">
+
+<h3>Camila Ortega</h3>
+
+<p>
+Artista visual dedicada a la enseñanza de técnicas de dibujo
+y creatividad aplicada.
+</p>
+
+</article>
+
+    </div>
+
+</section>
+
+</main>
+
+<script>
+    const images = document.querySelectorAll(".slider-valores img");
+    const next = document.querySelector(".next-valores");
+    const prev = document.querySelector(".prev-valores");
+    
+    let index = 0;
+    
+    function showImage(i){
+      images.forEach(img => img.classList.remove("active"));
+      images[i].classList.add("active");
+    }
+    
+    next.addEventListener("click", () => {
+      index = (index + 1) % images.length;
+      showImage(index);
+    });
+    
+    prev.addEventListener("click", () => {
+      index = (index - 1 + images.length) % images.length;
+      showImage(index);
+    });
+    </script>
+
+
+<footer>
+
+<hr>
+
+<div class="footer-contenedor">
+
+<div class="footer-columna">
+<h4>Mentorix</h4>
+<p>Conectando conocimiento con aprendizaje.</p>
+<p class="copyright">© 2026 Mentorix</p>
+</div>
+
+<div class="footer-columna">
+<h4>Contacto</h4>
+<p>Email: contacto@mentorix.com</p>
+<p>Tel: +52 33 3656 5753</p>
+</div>
+
+<div class="footer-columna">
+<h4>Ubicación</h4>
+<p>Zapopan</p>
+<p>Jalisco, México</p>
+</div>
+
+</div>
+
+</footer>
